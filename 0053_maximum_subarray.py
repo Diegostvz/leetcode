@@ -90,6 +90,7 @@ if __name__ == "__main__":
         ([5, -1, 5], 9),  # keeping a negative in the middle pays off
         ([2, -10, 3], 3),  # start fresh after a big negative
         ([0, 0, 0], 0),
+        ([0, 0], 0),
     )
 
     for nums, expected in cases:
